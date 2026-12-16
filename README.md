@@ -9,18 +9,14 @@
 <br/><br/>
 
 <a href="https://minender-portfolio.netlify.app/">
-<img src="https://img.shields.io/badge/🌐_PORTFOLIO-0891B2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/PORTFOLIO-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/chiluka-minender">
-<img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:mininani73374@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/CONTACT-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=ChilukaMinender&style=flat-square&color=0891b2&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -52,21 +48,21 @@ I'm a Computer Science undergraduate and aspiring **Python / Full-Stack Develope
 
 <div align="center">
 
-### Programming Languages
+**Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark"/>
 
-### Backend & Database
+**Backend & Database**
 
-<img src="https://skillicons.dev/icons?i=django,flask,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=django,flask,mysql&theme=dark"/>
 
-### Frontend & Mobile Development
+**Frontend & Mobile Development**
 
-<img src="https://skillicons.dev/icons?i=react,flutter,dart&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,flutter,dart&theme=dark"/>
 
-### Development Tools
+**Development Tools**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
 </div>
 
@@ -88,7 +84,7 @@ I'm a Computer Science undergraduate and aspiring **Python / Full-Stack Develope
 
 **Connecting Farmers Directly With Customers**
 
-A full-stack marketplace designed to reduce middlemen and help farmers sell products directly to customers.
+A full-stack marketplace designed to help farmers sell products directly to customers.
 
 **Tech Stack**
 
@@ -111,14 +107,13 @@ A full-stack marketplace designed to reduce middlemen and help farmers sell prod
 </a>
 
 </td>
-
 <td width="50%" valign="top">
 
 <h3>📊 Credit EMI Studio</h3>
 
 **Making Loan Calculations Easier**
 
-A responsive loan EMI calculator that helps users understand monthly payments and repayment breakdowns.
+A responsive loan EMI calculator with interactive financial visualizations.
 
 **Tech Stack**
 
@@ -150,7 +145,7 @@ A responsive loan EMI calculator that helps users understand monthly payments an
 
 **AI-Powered Resume Builder**
 
-A resume-building application that uses Google's Gemini API to generate professional resume summaries.
+A resume-building application using Google's Gemini API to generate professional resume summaries.
 
 **Tech Stack**
 
@@ -173,14 +168,13 @@ A resume-building application that uses Google's Gemini API to generate professi
 </a>
 
 </td>
-
 <td width="50%" valign="top">
 
 <h3>📱 Nexu Task Manager</h3>
 
 **Simple Task Management, Built With Flutter**
 
-A mobile-oriented task management application with local data persistence.
+A task management application with local data persistence.
 
 **Tech Stack**
 
@@ -222,17 +216,25 @@ Explore more: **[GitHub Repositories →](https://github.com/ChilukaMinender?tab
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/clipy-recorder/clipy/pulls?q=is%3Apr+author%3AChilukaMinender">
+<img src="https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Open Source Contributor"/>
+</a>
 
 ### Clipy — Open Source Contributor
+
+**Turning small improvements into meaningful contributions.**
 
 </div>
 
 - Contributed documentation improvements to Clipy.
 - Successfully merged documentation Pull Request **#54**.
-- Experienced collaborative development through GitHub.
+- Gained practical experience with GitHub collaboration and open-source workflows.
+
+<div align="center">
 
 <a href="https://github.com/clipy-recorder/clipy/pulls?q=is%3Apr+author%3AChilukaMinender">Explore My Contribution →</a>
+
+</div>
 
 ---
 
@@ -251,7 +253,7 @@ Explore more: **[GitHub Repositories →](https://github.com/ChilukaMinender?tab
 </div>
 
 **My DSA Journey:**  
-<a href="https://github.com/ChilukaMinender/leetcode-dsa-solutions">📚 Explore LeetCode Solutions</a>
+📚 [Explore LeetCode Solutions](https://github.com/ChilukaMinender/leetcode-dsa-solutions)
 
 ---
 
