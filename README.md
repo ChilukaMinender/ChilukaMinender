@@ -66,7 +66,7 @@ A full-stack farm-to-customer marketplace connecting farmers directly with custo
 - Cart, checkout and order management
 - Stock restoration after order cancellation
 
-<a href="https://farmdirect-rkk8.onrender.com">🌐 Live Demo</a> · <a href="https://github.com/ChilukaMinender/FarmDirect">📂 Source Code</a>
+<a href="https://6a19c4b035517a6dda113c07--glistening-rolypoly-a5b98a.netlify.app/">🌐 Live Demo</a>href="https://github.com/ChilukaMinender/FarmDirect">📂 Source Code</a>
 
 </td>
 <td width="50%" valign="top">
