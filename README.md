@@ -358,8 +358,15 @@ Explore more: **[GitHub Repositories →](https://github.com/ChilukaMinender?tab
 
 <img width="75%" src="https://streak-stats.demolab.com?user=ChilukaMinender&hide_border=true&background=0D1117&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=94A3B8" />
 
+<br/><br/>
+
+### 📈 CONTRIBUTION ACTIVITY
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ChilukaMinender&bg_color=0D1117&color=67E8F9&line=0891B2&point=A78BFA&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" />
+
 </div>
 
+---
 ---
 
 ## 🤝 LET'S CONNECT
