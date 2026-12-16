@@ -1,88 +1,144 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,45:312e81,100:0891b2&height=220&section=header&text=CHILUKA%20MINENDER&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Python%20%7C%20Full-Stack%20Developer&descAlignY=57&descSize=17&animation=fadeIn" width="100%" alt="Chiluka Minender profile banner"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1100&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+real-world+software;Python+%7C+Django+%7C+React;Learning+by+building+and+shipping;Turning+ideas+into+working+products" alt="Typing introduction"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090E1A,35:172554,70:312E81,100:0891B2&height=240&section=header&text=CHILUKA%20MINENDER&fontSize=44&fontColor=FFFFFF&fontAlignY=35&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE&descSize=16&descAlignY=55&animation=fadeIn" />
 
 <br/>
 
-<a href="https://minender-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0891b2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/chiluka-minender"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563eb?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:mininani73374@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7c3aed?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Python+%26+Full-Stack+Developer;Building+Practical+Digital+Solutions;Turning+Ideas+Into+Working+Products;Always+Learning.+Always+Building." />
+
+<br/><br/>
+
+<a href="https://minender-portfolio.netlify.app/">
+<img src="https://img.shields.io/badge/🌐_PORTFOLIO-0891B2?style=for-the-badge" />
+</a>
+<a href="https://www.linkedin.com/in/chiluka-minender">
+<img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:mininani73374@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=ChilukaMinender&style=flat-square&color=0891b2&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
-
-I'm a Computer Science undergraduate and aspiring **Python / Full-Stack Developer** passionate about building practical applications and solving real-world problems through code.
-
-- 🎓 B.Tech CSE — Vaagdevi Engineering College
-- 💻 Interested in Python, Django, frontend development and full-stack engineering.
-- 🚀 Built projects involving web applications, AI integration and mobile development.
-- 🌱 Currently strengthening JavaScript, React and problem-solving skills.
-- 🤝 Contributed to an open-source project through a merged documentation PR.
-- 📍 Telangana, India
-
-> I believe in learning by building, understanding the logic behind the code, and improving with every project.
-
-## 🛠️ Tech Stack
-
 <div align="center">
 
-**Languages**
+### `> WHO AM I ?`
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js" />
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=django,flask,mysql" />
-
-**Frontend & Mobile**
-
-<img src="https://skillicons.dev/icons?i=react,flutter,dart" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+**A developer who enjoys turning ideas into useful software.**
 
 </div>
 
-## 🚀 Featured Projects
+I'm a Computer Science undergraduate and aspiring **Python / Full-Stack Developer**, interested in building practical applications, exploring new technologies and solving real-world problems through programming.
+
+- 🎓 B.Tech in Computer Science — Vaagdevi Engineering College.
+- 💻 Interested in Python, Django, JavaScript and full-stack development.
+- 🚀 Building web applications, AI-powered tools and mobile applications.
+- 🧠 Practising Data Structures and Algorithms with Python and JavaScript.
+- 🌱 Currently improving my React and frontend development skills.
+- 🤝 Open-source contributor with a successfully merged Clipy documentation PR.
+- 📍 Telangana, India.
+
+> **My philosophy:** Don't just write code. Understand it, build something meaningful and keep improving.
+
+---
+
+## ⚡ TECHNOLOGY ARSENAL
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
+
+### Backend & Database
+
+<img src="https://skillicons.dev/icons?i=django,flask,mysql&theme=dark" />
+
+### Frontend & Mobile Development
+
+<img src="https://skillicons.dev/icons?i=react,flutter,dart&theme=dark" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+
+</div>
+
+---
+
+## 🚀 PROJECTS THAT DEFINE MY JOURNEY
+
+<div align="center">
+
+*Some things I've built, learned and improved along the way.*
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌾 FarmDirect
+<h3>🌾 FarmDirect</h3>
 
-A full-stack farm-to-customer marketplace connecting farmers directly with customers.
+**Connecting Farmers Directly With Customers**
 
-**Tech:** Python · Django · MySQL · HTML · CSS · JavaScript
+A full-stack marketplace designed to reduce middlemen and help farmers sell products directly to customers.
 
-- Authentication and user dashboards
-- Product management and search
-- Cart, checkout and order management
-- Stock restoration after order cancellation
+**Tech Stack**
 
-<a href="https://6a19c4b035517a6dda113c07--glistening-rolypoly-a5b98a.netlify.app/">🌐 Live Demo</a>href="https://github.com/ChilukaMinender/FarmDirect">📂 Source Code</a>
+`Python` `Django` `MySQL` `HTML` `CSS` `JavaScript`
+
+**Key Features**
+- User authentication and dashboards.
+- Farmer product management.
+- Product search and categories.
+- Shopping cart and checkout.
+- Order management and stock restoration.
+
+<br/>
+
+<a href="https://farmdirect-rkk8.onrender.com">
+<img src="https://img.shields.io/badge/VIEW_LIVE-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://github.com/ChilukaMinender/FarmDirect">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
+
 <td width="50%" valign="top">
 
-### 📊 Credit EMI Studio
+<h3>📊 Credit EMI Studio</h3>
 
-A responsive loan EMI calculator with interactive financial visualizations.
+**Making Loan Calculations Easier**
 
-**Tech:** React · JavaScript · Vite · Recharts
+A responsive loan EMI calculator that helps users understand monthly payments and repayment breakdowns.
 
-- Real-time EMI calculations
-- Input validation and reset functionality
-- Principal and interest visualization
-- Loan repayment breakdown
+**Tech Stack**
 
-<a href="https://credit-emi-studio.vercel.app">🌐 Live Demo</a> · <a href="https://github.com/ChilukaMinender/credit-emi-studio">📂 Source Code</a>
+`React` `JavaScript` `Vite` `Recharts`
+
+**Key Features**
+- Real-time EMI calculations.
+- Input validation.
+- Principal and interest visualization.
+- Interactive repayment breakdown.
+- Responsive interface.
+
+<br/>
+
+<a href="https://credit-emi-studio.vercel.app">
+<img src="https://img.shields.io/badge/VIEW_LIVE-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/ChilukaMinender/credit-emi-studio">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
@@ -90,86 +146,152 @@ A responsive loan EMI calculator with interactive financial visualizations.
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 CareerCraft AI
+<h3>🤖 CareerCraft AI</h3>
 
-An AI-powered resume builder that generates professional resume summaries.
+**AI-Powered Resume Builder**
 
-**Tech:** HTML · CSS · JavaScript · Python · Flask · Gemini API
+A resume-building application that uses Google's Gemini API to generate professional resume summaries.
 
-- AI-generated resume summaries
-- Live resume preview
-- Multiple resume templates
-- PDF downloads and theme switching
+**Tech Stack**
 
-<a href="https://6a19c04-glistening-rolypoly-a5b98a.netlify.app/">🌐 Live Demo</a> · <a href="https://github.com/ChilukaMinender/careercraft-ai">📂 Source Code</a>
+`Python` `Flask` `JavaScript` `Gemini API` `HTML` `CSS`
+
+**Key Features**
+- AI-generated resume summaries.
+- Live resume preview.
+- Multiple resume templates.
+- PDF resume downloads.
+- Dark and light modes.
+
+<br/>
+
+<a href="https://6a19c4b035517a6dda113c07--glistening-rolypoly-a5b98a.netlify.app/">
+<img src="https://img.shields.io/badge/VIEW_LIVE-0891B2?style=for-the-badge&logo=netlify&logoColor=white"/>
+</a>
+<a href="https://github.com/ChilukaMinender/careercraft-ai">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
+
 <td width="50%" valign="top">
 
-### 📱 Nexu Task Manager
+<h3>📱 Nexu Task Manager</h3>
 
-A Flutter-based task management application with local data persistence.
+**Simple Task Management, Built With Flutter**
 
-**Tech:** Flutter · Dart · shared_preferences
+A mobile-oriented task management application with local data persistence.
 
-- Add, edit and delete tasks
-- Mark tasks as completed
-- Search and filter tasks
-- Dashboard with task statistics
+**Tech Stack**
 
-<a href="https://github.com/ChilukaMinender/nexu-task-manager">📂 Source Code</a>
+`Flutter` `Dart` `shared_preferences`
+
+**Key Features**
+- Create, edit and delete tasks.
+- Mark tasks as completed.
+- Search tasks.
+- Pending and completed task views.
+- Dashboard with task statistics.
+- Local data persistence.
+
+<br/>
+
+<a href="https://github.com/ChilukaMinender/nexu-task-manager">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
 </table>
 
-## 🌱 Currently Working On
+---
 
-- Strengthening Data Structures and Algorithms using Python and JavaScript.
-- Improving frontend development with React.
-- Building and documenting projects on GitHub.
+## 🧪 MORE EXPERIMENTS & PROJECTS
 
-**DSA Repository:** <a href="https://github.com/ChilukaMinender/leetcode-dsa-solutions">LeetCode DSA Solutions</a>
+| Project | Description | Technologies |
+|---|---|---|
+| GrowEasy AI CSV Importer | AI-assisted CSV import and data workflow | Next.js, TypeScript, Express, Gemini |
+| SDN IoT Factory Traffic Optimization | Network simulation and intelligent routing exploration | Python, Flask, SQLite, Matplotlib |
+| Developer Portfolio | Personal portfolio showcasing my projects and skills | HTML, CSS, JavaScript |
 
-## 🤝 Open Source Contribution
+Explore more: **[GitHub Repositories →](https://github.com/ChilukaMinender?tab=repositories)**
 
-**Clipy — Open Source Contributor**
+---
 
-- Contributed documentation improvements.
-- Pull Request #54 successfully merged.
-- Gained practical experience with GitHub collaboration and open-source workflows.
-
-<a href="https://github.com/clipy-recorder/clipy/pulls?q=is%3Apr+author%3AChilukaMinender">View My Contribution</a>
-
-## 📈 GitHub Activity
+## 🏆 OPEN-SOURCE CONTRIBUTION
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ChilukaMinender&show_icons=true&hide_border=true&bg_color=0d1117&title_color=67e8f9&icon_color=a78bfa&text_color=cbd5e1" alt="GitHub statistics"/>
+<img src="https://img.shields.io/badge/OPEN_SOURCE-CONTRIBUTOR-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChilukaMinender&layout=compact&hide_border=true&bg_color=0d1117&title_color=67e8f9&text_color=cbd5e1&langs_count=6" alt="Top programming languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=ChilukaMinender&hide_border=true&background=0D1117&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak"/>
+### Clipy — Open Source Contributor
 
 </div>
 
-## 📬 Let's Connect
+- Contributed documentation improvements to Clipy.
+- Successfully merged documentation Pull Request **#54**.
+- Experienced collaborative development through GitHub.
 
-I'm interested in connecting with developers, collaborating on projects and exploring software development opportunities.
+<a href="https://github.com/clipy-recorder/clipy/pulls?q=is%3Apr+author%3AChilukaMinender">Explore My Contribution →</a>
+
+---
+
+## 🧠 CURRENTLY LEVELING UP
 
 <div align="center">
 
-<a href="https://minender-portfolio.netlify.app/">Portfolio</a> ·
-<a href="https://www.linkedin.com/in/chiluka-minender">LinkedIn</a> ·
-<a href="https://github.com/ChilukaMinender">GitHub</a> ·
-<a href="mailto:mininani73374@gmail.com">Email</a>
+| Focus Area | Current Goal |
+|:---|:---|
+| 🐍 Python | Stronger problem-solving and backend development |
+| ⚡ JavaScript | DOM, ES6+ and application logic |
+| ⚛️ React | Components, state, props and hooks |
+| 🧩 DSA | Arrays, strings, hash maps and algorithms |
+| 🌐 Full Stack | Building complete and practical applications |
+
+</div>
+
+**My DSA Journey:**  
+<a href="https://github.com/ChilukaMinender/leetcode-dsa-solutions">📚 Explore LeetCode Solutions</a>
+
+---
+
+## 📊 GITHUB ANALYTICS
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ChilukaMinender&show_icons=true&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChilukaMinender&layout=compact&hide_border=true&bg_color=0D1117&title_color=67E8F9&text_color=CBD5E1&langs_count=6" />
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891b2,100:312e81&height=3&section=footer" width="100%"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=ChilukaMinender&hide_border=true&background=0D1117&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=94A3B8" />
 
-**Building. Learning. Improving. One commit at a time.**
+</div>
+
+---
+
+## 🤝 LET'S CONNECT
+
+<div align="center">
+
+### Have an idea? Let's build something useful.
+
+I'm interested in connecting with developers, collaborating on meaningful projects and exploring software development opportunities.
+
+<br/>
+
+<a href="https://minender-portfolio.netlify.app/">🌐 Portfolio</a> &nbsp; • &nbsp;
+<a href="https://www.linkedin.com/in/chiluka-minender">💼 LinkedIn</a> &nbsp; • &nbsp;
+<a href="https://github.com/ChilukaMinender">💻 GitHub</a> &nbsp; • &nbsp;
+<a href="mailto:mininani73374@gmail.com">✉️ Email</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:090E1A&height=120&section=footer"/>
+
+**`BUILD • LEARN • REPEAT`**
+
+<sub>Crafted with curiosity, powered by code, and improved with every commit.</sub>
 
 </div>
