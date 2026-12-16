@@ -360,13 +360,16 @@ Explore more: **[GitHub Repositories →](https://github.com/ChilukaMinender?tab
 
 <br/><br/>
 
-### 📈 CONTRIBUTION ACTIVITY
+### 🐍 MY CONTRIBUTION JOURNEY
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ChilukaMinender&bg_color=0D1117&color=67E8F9&line=0891B2&point=A78BFA&area=true&hide_border=true&custom_title=My%20GitHub%20Activity" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChilukaMinender/ChilukaMinender/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChilukaMinender/ChilukaMinender/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/ChilukaMinender/ChilukaMinender/output/github-snake.svg" width="100%" />
+</picture>
 
 </div>
 
----
 ---
 
 ## 🤝 LET'S CONNECT
