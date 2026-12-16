@@ -68,144 +68,233 @@ I'm a Computer Science undergraduate and aspiring **Python / Full-Stack Develope
 
 ---
 
-## 🚀 PROJECTS THAT DEFINE MY JOURNEY
+## 🚀 FEATURED PROJECTS
 
 <div align="center">
 
-*Some things I've built, learned and improved along the way.*
+*Ideas turned into applications, experiments and practical solutions.*
 
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
 
-<h3>🌾 FarmDirect</h3>
+<td width="33%" valign="top">
 
-**Connecting Farmers Directly With Customers**
+<h3 align="center">🌾 FarmDirect</h3>
 
-A full-stack marketplace designed to help farmers sell products directly to customers.
+<p align="center"><b>Farm-to-Customer Marketplace</b></p>
 
-**Tech Stack**
+<p align="center">
+A full-stack marketplace helping farmers connect directly with customers.
+</p>
 
-`Python` `Django` `MySQL` `HTML` `CSS` `JavaScript`
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,django,mysql,html,css,js" />
+</p>
 
-**Key Features**
-- User authentication and dashboards.
-- Farmer product management.
-- Product search and categories.
-- Shopping cart and checkout.
-- Order management and stock restoration.
+**Highlights**
+- Authentication and dashboards
+- Farmer product management
+- Search and categories
+- Shopping cart and checkout
+- Order management and stock restoration
 
-<br/>
-
+<p align="center">
 <a href="https://farmdirect-rkk8.onrender.com">
-<img src="https://img.shields.io/badge/VIEW_LIVE-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/LIVE_DEMO-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
+<br/><br/>
 <a href="https://github.com/ChilukaMinender/FarmDirect">
 <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</p>
 
 </td>
-<td width="50%" valign="top">
 
-<h3>📊 Credit EMI Studio</h3>
+<td width="33%" valign="top">
 
-**Making Loan Calculations Easier**
+<h3 align="center">💰 Credit EMI Studio</h3>
 
-A responsive loan EMI calculator with interactive financial visualizations.
+<p align="center"><b>Interactive Loan EMI Calculator</b></p>
 
-**Tech Stack**
+<p align="center">
+A responsive calculator that simplifies loan calculations and repayment visualization.
+</p>
 
-`React` `JavaScript` `Vite` `Recharts`
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,js,vite" />
+</p>
 
-**Key Features**
-- Real-time EMI calculations.
-- Input validation.
-- Principal and interest visualization.
-- Interactive repayment breakdown.
-- Responsive interface.
+**Highlights**
+- Real-time EMI calculations
+- Input validation
+- Principal and interest visualization
+- Interactive repayment breakdown
+- Responsive interface
 
-<br/>
-
+<p align="center">
 <a href="https://credit-emi-studio.vercel.app">
-<img src="https://img.shields.io/badge/VIEW_LIVE-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/LIVE_DEMO-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
+<br/><br/>
 <a href="https://github.com/ChilukaMinender/credit-emi-studio">
 <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</p>
 
 </td>
-</tr>
 
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-<h3>🤖 CareerCraft AI</h3>
+<h3 align="center">🤖 CareerCraft AI</h3>
 
-**AI-Powered Resume Builder**
+<p align="center"><b>AI-Powered Resume Builder</b></p>
 
+<p align="center">
 A resume-building application using Google's Gemini API to generate professional resume summaries.
+</p>
 
-**Tech Stack**
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,flask,html,css,js" />
+</p>
 
-`Python` `Flask` `JavaScript` `Gemini API` `HTML` `CSS`
+**Highlights**
+- AI-generated resume summaries
+- Live resume preview
+- Multiple resume templates
+- PDF downloads
+- Dark and light modes
 
-**Key Features**
-- AI-generated resume summaries.
-- Live resume preview.
-- Multiple resume templates.
-- PDF resume downloads.
-- Dark and light modes.
-
-<br/>
-
+<p align="center">
 <a href="https://6a19c4b035517a6dda113c07--glistening-rolypoly-a5b98a.netlify.app/">
-<img src="https://img.shields.io/badge/VIEW_LIVE-0891B2?style=for-the-badge&logo=netlify&logoColor=white"/>
+<img src="https://img.shields.io/badge/LIVE_DEMO-0891B2?style=for-the-badge&logo=netlify&logoColor=white"/>
 </a>
+<br/><br/>
 <a href="https://github.com/ChilukaMinender/careercraft-ai">
 <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</p>
 
 </td>
-<td width="50%" valign="top">
 
-<h3>📱 Nexu Task Manager</h3>
+</tr>
+<tr>
 
-**Simple Task Management, Built With Flutter**
+<td width="33%" valign="top">
 
-A task management application with local data persistence.
+<h3 align="center">📱 Nexu Task Manager</h3>
 
-**Tech Stack**
+<p align="center"><b>Flutter Task Management App</b></p>
 
-`Flutter` `Dart` `shared_preferences`
+<p align="center">
+A task management application with local data persistence and task tracking.
+</p>
 
-**Key Features**
-- Create, edit and delete tasks.
-- Mark tasks as completed.
-- Search tasks.
-- Pending and completed task views.
-- Dashboard with task statistics.
-- Local data persistence.
+<p align="center">
+<img src="https://skillicons.dev/icons?i=flutter,dart" />
+</p>
 
-<br/>
+**Highlights**
+- Create, edit and delete tasks
+- Mark tasks as completed
+- Search functionality
+- Pending and completed views
+- Dashboard statistics
+- Local data persistence
 
+<p align="center">
 <a href="https://github.com/ChilukaMinender/nexu-task-manager">
 <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</p>
 
 </td>
+
+<td width="33%" valign="top">
+
+<h3 align="center">📊 SDN IoT Optimization</h3>
+
+<p align="center"><b>Network Traffic Simulation</b></p>
+
+<p align="center">
+A simulation project exploring intelligent routing algorithms and network performance visualization.
+</p>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,flask,html,css,js" />
+</p>
+
+**Highlights**
+- Network simulation
+- Bellman-Ford and A* routing
+- Performance visualization
+- Traffic optimization exploration
+- Flask-based interface
+
+<p align="center">
+<a href="https://sdn-iot-factory-optimization.onrender.com/auth">
+<img src="https://img.shields.io/badge/LIVE_DEMO-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<br/><br/>
+<a href="https://github.com/ChilukaMinender/SDN-IoT-Factory-Traffic-Optimization">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+
+<td width="33%" valign="top">
+
+<h3 align="center">🌐 Developer Portfolio</h3>
+
+<p align="center"><b>Personal Developer Portfolio</b></p>
+
+<p align="center">
+A personal website showcasing my projects, technical skills and development journey.
+</p>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+**Highlights**
+- Personal introduction
+- Project showcase
+- Technical skills
+- Responsive design
+- Contact and social links
+
+<p align="center">
+<a href="https://minender-portfolio.netlify.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-0891B2?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<br/><br/>
+<a href="https://github.com/ChilukaMinender/minender-portfolio">
+<img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+
 </tr>
 </table>
+
+<div align="center">
+
+<a href="https://github.com/ChilukaMinender?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-312E81?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
 ## 🧪 MORE EXPERIMENTS & PROJECTS
 
 | Project | Description | Technologies |
-|---|---|---|
+|:---|:---|:---|
 | GrowEasy AI CSV Importer | AI-assisted CSV import and data workflow | Next.js, TypeScript, Express, Gemini |
-| SDN IoT Factory Traffic Optimization | Network simulation and intelligent routing exploration | Python, Flask, SQLite, Matplotlib |
 | Developer Portfolio | Personal portfolio showcasing my projects and skills | HTML, CSS, JavaScript |
 
 Explore more: **[GitHub Repositories →](https://github.com/ChilukaMinender?tab=repositories)**
